@@ -1,3 +1,3 @@
 # Waterpoint Repair Workflow
 
-![Workflow for waterpoint repair](https://github.com/mihi-tr/TaarifaWaterpoints/raw/master/doc/Workflow-Waterpointrepair.svg)
+![Workflow for waterpoint repair](https://rawgithub.com/mihi-tr/TaarifaWaterpoints/master/doc/Workflow-Waterpointrepair.svg)
