@@ -1,10 +1,11 @@
 The following is intended to be a rough taxonomy of water point failure mechanisms. There are three groups:  
-1) reasons the water point has been shut down (as in non-functional and beyond repair).  
-2) reasons that the water point as a whole is broken (but fixable, potentially).  
-3) A pair of fields. If an individual component has failed to identify the component & the associated failure mechanism. The component needs to be multiply selectable (with mechanisms) as more than one thing can break.  
+(1) reasons the water point has been shut down (as in non-functional and beyond repair).  
+(2) reasons that the water point as a whole is broken (but fixable, potentially).  
+(3) A pair of fields. If an individual component has failed to identify the component & the associated failure mechanism. The component needs to be multiply selectable (with mechanisms) as more than one thing can break.  
 I've kept "Broken" in the lists probably as a default.
 
 **WATERPOINT ABANDONED** (Not functional)  
+_Note - the following is a mix of reasons abandoned, and actions following closure. Needs some disambiguation_
 Waterpoint closed  
 All equipment removed  
 Refugee camp closed  
@@ -16,6 +17,7 @@ Insufficient water
 No need for WP (e.g. population moved away)  
 Plugged  
 Alternative WP nearby  
+Electrical supply gone  
 
 
 **WATERPOINT NEEDS FIXING** (inactive but not yet abandoned)  
@@ -63,14 +65,25 @@ Collapsed
 * earthquake
 
 Construction incomplete
+
 Dam collapsed  
+
 Dam silted-up  
-Pump insufficient  
+
+Pump insufficient
 * too weak: not pumping water up
-* (is this different from Insufficient water supply? I think so)
+* (is this different from Insufficient water supply? I think so)  
+
 Under construction  
+
 Too much resistance on the hand pump  
+
 Outdated equipment  
+
+Electrical supply problem
+* Supply broken (part of the WP)  
+* Supply broken (needs electrical distributor to fix)  
+* Supply missing  
 
 
 **COMPONENTS**  (to be paired with FAILURE TYPE below)<br>
