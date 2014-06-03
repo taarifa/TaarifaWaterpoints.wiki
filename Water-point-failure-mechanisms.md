@@ -6,30 +6,32 @@ The following is intended to be a rough taxonomy of water point failure mechanis
 I've kept "Broken" in the lists despite being ambiguous with other option as a possible default.  
 
 **WATERPOINT ABANDONED** (Not functional)  
-_Note - the following is a mix of reasons abandoned, and actions following closure. Needs some disambiguation_
 Waterpoint closed  
-All equipment removed  
-Refugee camp closed  
 Community leaders' decision  
-Disconnected  
 Never worked since construction  
-Poor water quality  
-Insufficient water  
-No need for WP (e.g. population moved away)  
-Plugged  
+Poor water quality (see below in the fixable list for more details)  
+Insufficient water (see below in the fixable list for more details)  
+No need for the WP (e.g. population moved away)  
 Alternative WP nearby  
 Electrical supply gone  
+Land rights  
+Refugee camp closed  
 
+_The following are listed in the Ministry data but are actions taken following closure rather than reasons for closure_  
+All equipment removed  
+Disconnected  
+Plugged  
+  
 
 **WATERPOINT NEEDS FIXING** (inactive but not yet abandoned)  
 _NB: bullets in this list are notes and not intended as sub-types unless stated_  
 
-Accumulation  (but cf. "Intake" below)
-* of sand  
-* blocked by mud  
-
 Broken
 * careless use  
+
+Accumulation  (but note, better if a particular component can be identified as Blocked)
+* of sand  
+* blocked by mud  
 
 Insufficient water supply
 * water diverted (e.g. to another village)  
@@ -53,6 +55,7 @@ Poor water quality
 * bad taste of water
 * saline / salty
 * defecation at site
+* dead body in supply
 
 Cost
 * bill not paid
@@ -132,6 +135,13 @@ Windmill<br>
 **COMPONENT FAILURE TYPE**  
 Broken		(might be a default - not sure it's different from Damaged)  
 Missing     (includes "stolen")  
-Damaged  -> (Sub-types of Cracked, Leaking, Bent, Salt damage, Rusted, Burst, Not sealed)  
 Blocked  
 Poorly sited  
+Damaged  -> Sub-types:
+* Cracked
+* Leaking
+* Bent
+* Salt-damaged
+* Rusted
+* Burst
+* Not sealed  
