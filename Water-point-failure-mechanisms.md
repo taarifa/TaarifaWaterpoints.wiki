@@ -1,8 +1,9 @@
 The following is intended to be a rough taxonomy of water point failure mechanisms. There are three groups:  
 (1) reasons the water point has been shut down (as in non-functional and beyond repair).  
 (2) reasons that the water point as a whole is broken (but fixable, potentially).  
-(3) A pair of fields. If an individual component has failed to identify the component & the associated failure mechanism. The component needs to be multiply selectable (with mechanisms) as more than one thing can break.  
-I've kept "Broken" in the lists probably as a default.
+(3) reasons that (a) particular component(s) of a WP has failed, needing repair. This is specified by a pair of fields: the individual component & the associated failure mechanism. Components need to be multiply selectable (with mechanisms) as more than one component may be broken.  
+
+I've kept "Broken" in the lists despite being ambiguous with other option as a possible default.  
 
 **WATERPOINT ABANDONED** (Not functional)  
 _Note - the following is a mix of reasons abandoned, and actions following closure. Needs some disambiguation_
