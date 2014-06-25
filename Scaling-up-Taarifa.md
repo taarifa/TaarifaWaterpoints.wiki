@@ -1,0 +1,5 @@
+Initial scale up in Kidete village has revealed that the best way to implement Taarifa in a particular region is through a part presentation - part interactive workshop approach. 
+
+Ideally the presentation should be carried out by the local implementing partner, with the Taarifa representative running the short workshop on how to report water points. The presentation will focus on introducing the aims of the Taarifa platform and the benefits of using it for all of those involved. 
+
+The workshop will provide actual hands-on examples on how to report the status of a water point via text message or other medium. Having the workshop take place at different water points within the community helps participants understand that it is a project that very much benefits them and their community and makes it more tangible for those present.
